@@ -44,9 +44,15 @@ ul.list li{margin-bottom:8px}
 .price{display:flex;align-items:baseline;gap:10px;margin:6px 0 4px}
 .price b{font-size:34px;font-weight:900}
 .price span{color:var(--soft);font-size:14px}
+.pay{border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 16px;margin:4px 0 16px}
+.payline{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.payline span{font-weight:800}
+.payline b{font-size:22px;letter-spacing:.5px;font-family:ui-monospace,Menlo,Consolas,monospace}
+.payname{font-size:13px;color:var(--soft);margin-top:4px}
+.copy{margin-top:10px;background:var(--accent2);color:var(--accent);border:0;border-radius:10px;padding:8px 14px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit}
 .steps{counter-reset:s;margin:0;padding:0;list-style:none}
 .steps li{counter-increment:s;position:relative;padding-right:38px;margin-bottom:12px}
-.steps li:before{content:counter(s);position:absolute;right:0;top:2px;width:26px;height:26px;border-radius:50%;
+.steps li:before{content:counter(s, arabic-indic);position:absolute;right:0;top:2px;width:26px;height:26px;border-radius:50%;
   background:var(--accent2);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
 .note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15px;color:#2b2620}
 details{border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 14px;margin-bottom:10px}
@@ -112,13 +118,19 @@ footer .logo{color:var(--ink);font-size:20px;margin-bottom:6px}
 
   <section id="buy">
     <h2>السعر وإزاي توصلك</h2>
-    <div class="price"><b>١٠٠ جنيه</b><span>مرة واحدة، والملف ليك</span></div>
+    <div class="price"><b>١٠٠ جنيه</b><span>مرة واحدة، للملف كامل</span></div>
+    <p style="margin:0 0 10px">اللي هيوصلك: ملف PDF واحد، ٤٢ صفحة، مقاس A4، عربي، جاهز للطباعة على طول.</p>
+    <div class="pay">
+      <div class="payline"><span>فودافون كاش أو إنستاباي</span><b dir="ltr">01213913507</b></div>
+      <div class="payname">الاسم على المحفظة: عمر خالد</div>
+      <button class="copy" id="copy-num" type="button">انسخ الرقم</button>
+    </div>
     <ol class="steps">
-      <li>دوس على زرار واتساب تحت، وهيفتح برسالة جاهزة.</li>
-      <li>حوّل ١٠٠ جنيه فودافون كاش أو إنستاباي، وابعت صورة التحويل.</li>
-      <li>يوصلك ملف الـPDF على واتساب في نفس اليوم.</li>
+      <li>حوّل ١٠٠ جنيه على الرقم اللي فوق، فودافون كاش أو إنستاباي.</li>
+      <li>ابعت صورة التحويل على واتساب ومعاها اسمك.</li>
+      <li>يوصلك ملف الـPDF على نفس المحادثة، عادة في خلال دقايق، وأقصى حاجة نفس اليوم.</li>
     </ol>
-    <a class="cta" id="buy-main" href="#">اطلب الحزمة على واتساب</a>
+    <a class="cta" id="buy-main" href="#">افتح واتساب وابعت التحويل</a>
   </section>
 
   <section>
@@ -127,15 +139,17 @@ footer .logo{color:var(--ink);font-size:20px;margin-bottom:6px}
     <details><summary>بتشتغل على الموبايل؟</summary><p>الملف PDF بيتفتح على الموبايل والكمبيوتر، والطباعة من أي طابعة A4. الأفضل تطبعه من كمبيوتر.</p></details>
     <details><summary>فيها تشخيص أو درجات معيارية؟</summary><p>لأ. الحزمة أداة مساعدة للأخصائي وليست بديلًا عن التشخيص الطبي. أعمار الظهور في الحزمة تقديرية ومرجعها مكتوب جواها.</p></details>
     <details><summary>أقدر أعدّل في الملف؟</summary><p>الملف جاهز للطباعة زي ما هو. لو محتاج تعديل في المحتوى، كلّمني على نفس رقم الواتساب.</p></details>
+    <details><summary>لو الملف مش عاجبني؟</summary><p>الملف رقمي وبيوصلك على طول بعد الدفع، فمفيش استرداد بعد التسليم. عشان كده في ٣ صفحات معاينة من الملف نفسه فوق، ولو عندك أي سؤال قبل ما تدفع اسألني على واتساب.</p></details>
+    <details><summary>لو الملف مش بيفتح أو فيه صفحة ناقصة؟</summary><p>ابعتلي على نفس رقم الواتساب وأنا أبعتهولك تاني على طول.</p></details>
   </section>
 
   <footer>
     <div class="logo brand">رفيق</div>
-    <div>مواد وأدوات لأخصائي التخاطب — رفيق</div>
+    <div>مواد وأدوات لأخصائي التخاطب · رفيق</div>
   </footer>
 </div>
 
-<div class="sticky"><div class="wrap"><a class="cta" id="buy-sticky" href="#">اطلب على واتساب — ١٠٠ جنيه</a></div></div>
+<div class="sticky"><div class="wrap"><a class="cta" id="buy-sticky" href="#">اطلب على واتساب · ١٠٠ جنيه</a></div></div>
 
 <script>
 (function(){
@@ -146,6 +160,16 @@ footer .logo{color:var(--ink);font-size:20px;margin-bottom:6px}
     var el = document.getElementById(id);
     if(el){ el.href = url; el.target = "_blank"; el.rel = "noopener"; }
   });
+  var btn = document.getElementById("copy-num");
+  if(btn){
+    btn.addEventListener("click", function(){
+      var num = "01213913507";
+      var done = function(){ btn.textContent = "اتنسخ ✓"; setTimeout(function(){ btn.textContent = "انسخ الرقم"; }, 2200); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(num).then(done).catch(function(){ btn.textContent = num; });
+      } else { btn.textContent = num; }
+    });
+  }
 })();
 </script>
 </body>

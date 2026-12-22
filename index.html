@@ -46,8 +46,8 @@ ul.list li{margin-bottom:8px}
 .price span{color:var(--soft);font-size:14px}
 .pay{border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px 16px;margin:4px 0 16px}
 .payline{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.payline span{font-weight:800}
-.payline b{font-size:22px;letter-spacing:.5px;font-family:ui-monospace,Menlo,Consolas,monospace}
+.paylimit{font-size:14px;font-weight:800;margin-bottom:8px}
+.paynum{display:block;font-size:24px;letter-spacing:.5px;font-family:ui-monospace,Menlo,Consolas,monospace;margin:2px 0}
 .payname{font-size:13px;color:var(--soft);margin-top:4px}
 .copy{margin-top:10px;background:var(--accent2);color:var(--accent);border:0;border-radius:10px;padding:8px 14px;font-weight:800;font-size:14px;cursor:pointer;font-family:inherit}
 .steps{counter-reset:s;margin:0;padding:0;list-style:none}
@@ -121,14 +121,15 @@ footer .logo{color:var(--ink);font-size:20px;margin-bottom:6px}
     <div class="price"><b>١٠٠ جنيه</b><span>مرة واحدة، للملف كامل</span></div>
     <p style="margin:0 0 10px">اللي هيوصلك: ملف PDF واحد، ٤٢ صفحة، مقاس A4، عربي، جاهز للطباعة على طول.</p>
     <div class="pay">
-      <div class="payline"><span>فودافون كاش أو إنستاباي</span><b dir="ltr">01213913507</b></div>
+      <div class="paylimit">الدفع من مصر بس دلوقتي: فودافون كاش أو إنستاباي</div>
+      <b class="paynum" dir="ltr">01213913507</b>
       <div class="payname">الاسم على المحفظة: عمر خالد</div>
       <button class="copy" id="copy-num" type="button">انسخ الرقم</button>
     </div>
     <ol class="steps">
       <li>حوّل ١٠٠ جنيه على الرقم اللي فوق، فودافون كاش أو إنستاباي.</li>
       <li>ابعت صورة التحويل على واتساب ومعاها اسمك.</li>
-      <li>يوصلك ملف الـPDF على نفس المحادثة، عادة في خلال دقايق، وأقصى حاجة نفس اليوم.</li>
+      <li>يوصلك ملف الـPDF على نفس المحادثة في نفس اليوم.</li>
     </ol>
     <a class="cta" id="buy-main" href="#">افتح واتساب وابعت التحويل</a>
   </section>
@@ -139,7 +140,7 @@ footer .logo{color:var(--ink);font-size:20px;margin-bottom:6px}
     <details><summary>بتشتغل على الموبايل؟</summary><p>الملف PDF بيتفتح على الموبايل والكمبيوتر، والطباعة من أي طابعة A4. الأفضل تطبعه من كمبيوتر.</p></details>
     <details><summary>فيها تشخيص أو درجات معيارية؟</summary><p>لأ. الحزمة أداة مساعدة للأخصائي وليست بديلًا عن التشخيص الطبي. أعمار الظهور في الحزمة تقديرية ومرجعها مكتوب جواها.</p></details>
     <details><summary>أقدر أعدّل في الملف؟</summary><p>الملف جاهز للطباعة زي ما هو. لو محتاج تعديل في المحتوى، كلّمني على نفس رقم الواتساب.</p></details>
-    <details><summary>لو الملف مش عاجبني؟</summary><p>الملف رقمي وبيوصلك على طول بعد الدفع، فمفيش استرداد بعد التسليم. عشان كده في ٣ صفحات معاينة من الملف نفسه فوق، ولو عندك أي سؤال قبل ما تدفع اسألني على واتساب.</p></details>
+    <details><summary>لو الملف مش عاجبني؟</summary><p>الملف رقمي وبيوصلك على طول بعد الدفع، فمفيش استرداد بعد التسليم. لكن لو الملف مش مطابق للمعاينة، فلوسك ترجع. عشان كده في ٣ صفحات معاينة من الملف نفسه فوق، ولو عندك أي سؤال قبل ما تدفع اسألني على واتساب.</p></details>
     <details><summary>لو الملف مش بيفتح أو فيه صفحة ناقصة؟</summary><p>ابعتلي على نفس رقم الواتساب وأنا أبعتهولك تاني على طول.</p></details>
   </section>
 
